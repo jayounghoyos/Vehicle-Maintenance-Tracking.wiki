@@ -1,5 +1,3 @@
-# Vehicle Maintenance Tracking System (MTS)
-
 An internal vehicle maintenance tracking tool for City Logistics Fleet, built in response to RFP-012.
 
 ## The problem
